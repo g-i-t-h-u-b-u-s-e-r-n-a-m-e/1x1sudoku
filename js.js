@@ -33,4 +33,6 @@ function one() {
 
 async function win() {
     won = true;
+    await new Promise(resolve => setTimeout(resolve, 5000));
+    window.alert("You won!");
 }

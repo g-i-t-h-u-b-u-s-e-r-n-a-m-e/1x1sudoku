@@ -18,6 +18,31 @@ body {
     border-color: #606060;
     border-width: 30px;
     border-style: solid;
+    animation-name: winimation;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+}
+@keyframes winimation {
+    0% {transform: rotate(0deg);}
+    25% {transform: rotate(10deg);}
+    50% {transform: rotate(-10deg);}
+    75% {transform: rotate(10deg);}
+    100% {transform: rotate(0deg);}
+    0% {border-color: #606060;}
+    20% {border-color: blue;}
+    40% {border-color: purple;}
+    60% {border-color: red;}
+    80% {border-color: purple;}
+    90% {border-color: blue;}
+    100% {border-color: #606060;}
+    0% {background-image: radial-gradient(#DCDCDC, #DCDCDC);}
+    12.5% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #BBBBFF, #DCDCDC, #DCDCDC);}
+    25% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #8888FF, #DCDCDC, #DCDCDC);}
+    37.5% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #4444FF, #DCDCDC, #DCDCDC);}
+    50% {background-image: radial-gradient(#DCDCDC, #DCDCDC, blue, #DCDCDC, #DCDCDC);}
+    62.5% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #4444FF, #DCDCDC, #DCDCDC);}
+    75% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #8888FF, #DCDCDC, #DCDCDC);}
+    87.5% {background-image: radial-gradient(#DCDCDC, #DCDCDC, #BBBBFF, #DCDCDC, #DCDCDC);}
 }
 .button {
     width: 125px;
@@ -41,7 +66,7 @@ body {
 #cil {
     font-size: 75px;
     color: #606060;
-    margin-top: -720px;
+    margin-top: -735px;
     margin-left: 220px;
 }
 #nocil{
